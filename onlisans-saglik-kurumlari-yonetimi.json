@@ -1496,19 +1496,19 @@
                       "number":  9,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 1 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2022 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 1 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2021-2022 Güz Dönemi Ara Sınavındaki 19 geçerli soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2022 Güz Ara Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Sağlık sistemi, katastrofik sağlık harcaması, bilimsel yönetim, yönetişim, kalite güvencesi ve pazarlama karması temel kavramlarını kapsar.",
                                           "points":  [
                                                          "DSÖ Sağlık Sistemi Çerçevesi 6 yapı taşına dayanır: Hizmet sunumu, sağlık iş gücü, sağlık enformasyon sistemi, tıbbi ürün/aşı/teknolojiler, sağlık finansmanı, liderlik ve yönetişim.",
@@ -1970,19 +1970,19 @@
                       "number":  10,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 2 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 2 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2022-2023 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023 Güz Ara Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Alma-Ata Deklarasyonu, QALY, dijital hastane, TÜSKA akreditasyonu, Abraham Flexner, Feigenbaum ve pazarlama fonksiyonlarını kapsar.",
                                           "points":  [
                                                          "1978 Alma-Ata Deklarasyonu, temel sağlık hizmetlerinin devlet politikası haline gelmesinde dönüm noktasıdır.",
@@ -2463,19 +2463,19 @@
                       "number":  11,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 3 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023-2024 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 3 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2023-2024 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023-2024 Güz Ara Sınavı Özeti",
+                                          "title":  "2023-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Türkiye sağlık sistemi, Sağlıkta Dönüşüm Programı, sürveyans, ahlaki tehlike, PUKÖ döngüsü, kalite ve 7P hizmet pazarlamasını kapsar.",
                                           "points":  [
                                                          "Üniversite hastaneleri ikinci değil, üçüncü basamak (ileri uzmanlık ve eğitim) sağlık hizmeti sunar.",
@@ -2956,19 +2956,19 @@
                       "number":  12,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 4 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2024-2025 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 4 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2024-2025 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2024-2025 Güz Ara Sınavı Özeti",
+                                          "title":  "2024-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Sağlık finansmanı fonksiyonları, koruyucu sağlık, Yalın Altı Sigma, babacan davranış, Yataklı Tedavi Kurumları Kalite Yönergesi (2001), Çok Boyutlu Kalite Matrisi ve 4P (Neil Borden) konularını kapsar.",
                                           "points":  [
                                                          "Sağlık finansmanının 3 temel fonksiyonu: Parasal kaynakların edinilmesi, toplanması ve uygun yere tahsis edilmesidir.",
@@ -3450,19 +3450,19 @@
                       "number":  13,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 5 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2025-2026 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 5 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2025-2026 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2025-2026 Güz Ara Sınavı Özeti",
+                                          "title":  "2025-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Birinci basamak sağlık kurumları, 2008 Tallinn Şartı, klasik örgüt ilkeleri, Kaizen, Sağlık Bakanlığı 2012 kalite boyutları ve pazarlama denetimi konularını kapsar.",
                                           "points":  [
                                                          "Türkiye\u0027de Aile Sağlığı Merkezleri ve Yeşilay birinci basamak sağlık hizmeti sunar; özel hastaneler ikinci basamaktır.",

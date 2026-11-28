@@ -2762,20 +2762,20 @@
                       "id":  "gm-u9-2021-yaz",
                       "number":  9,
                       "term":  2,
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 1 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2021 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 1 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2021 Yaz Okulu Genel Muhasebe çıkmış sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
                                           "title":  "1. Bölüm: Stok, Amortisman ve Dönem Ayırıcı Hesaplar",
-                                          "summary":  "2021 Yaz Okulu sınavında en çok hesaplama sorusu Devamlı Envanter, Azalan Bakiyeler Amortismanı ve Gelecek Yıllara Ait Giderler (280) konularından gelmiştir.",
+                                          "summary":  "Özgün Deneme Sınavında en çok hesaplama sorusu Devamlı Envanter, Azalan Bakiyeler Amortismanı ve Gelecek Yıllara Ait Giderler (280) konularından gelmiştir.",
                                           "points":  [
                                                          "Devamlı envanterde 153 Ticari Mallar bakiyesi = Dönem Başı Stok + Alışlar - Alış İadeleri - Satılan Ticari Mallar Maliyeti (STMM).",
                                                          "Azalan bakiyeler yönteminde amortisman oranı normal oranın 2 katıdır (üst sınır %50) ve her yıl kalan net defter değeri üzerinden hesaplanır.",
@@ -3322,19 +3322,19 @@
                       "number":  10,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 2 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2022 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 2 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2021-2022 Yaz Okulu Genel Muhasebe sınavındaki 19 geçerli soruyu çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2022 Yaz Okulu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Temel bilanço eşitliği, normal amortisman, aralıklı envanterde Ticari Mallar bakiyesi, dönem ayırıcı hesaplar ve temel kavramları kapsar.",
                                           "points":  [
                                                          "Temel bilanço eşitliği: Varlıklar = Borçlar + Sermaye (Özkaynaklar).",
@@ -3799,19 +3799,19 @@
                       "number":  11,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 3 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 3 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2022-2023 Yaz Okulu Genel Muhasebe sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023 Yaz Okulu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Özel Maliyetler (264), aktif düzenleyici hesaplar, yansıtma kayıtları, 7/B maliyet hesapları, hisse senedi satış zararı ve banka kredisi faiz tahakkukunu kapsar.",
                                           "points":  [
                                                          "Kiralanan iş yerine yapılan asma tavan gibi değer artırıcı harcamalar 264 Özel Maliyetler hesabına borç kaydedilir.",
@@ -4296,19 +4296,19 @@
                       "number":  12,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 4 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2024 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 4 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2023-2024 Yaz Okulu Genel Muhasebe sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2024 Yaz Okulu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Satıcılar hesabı bakiyesi, duran varlık satış kâr/zararı, yenileme fonu (549), alacak senedi cirosu, sermaye taahhüdü ve dönem sonu işlemlerini kapsar.",
                                           "points":  [
                                                          "Duran varlık satış kâr/zararı = Satış Fiyatı - (Maliyet - Birikmiş Amortisman). Net değerden düşük fiyata satılırsa zarar doğar.",
@@ -4794,19 +4794,19 @@
                       "number":  13,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 5 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2025 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 5 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2024-2025 Yaz Okulu Genel Muhasebe sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2025 Yaz Okulu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "I. Tertip Yasal Yedek Akçe üst sınırı, 380 Gelecek Aylara Ait Gelirler, 101 Alınan Çekler tahsile verme, kesin mizan ve makine satış zararını kapsar.",
                                           "points":  [
                                                          "I. Tertip Yasal Yedek Akçe üst sınırı ödenmiş sermayenin %20\u0027sidir; hesaplanan %5 tutar üst sınırı aşıyorsa yalnızca kalan fark kadar ayrılır.",
@@ -5291,19 +5291,19 @@
                       "number":  14,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 6 (Genel Tekrar)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2026 Yaz Okulu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 6 (Genel Tekrar)",
                                    "avatar":  "📜",
                                    "introText":  "2025-2026 Yaz Okulu Genel Muhasebe sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2026 Yaz Okulu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Sosyal sorumluluk kavramı, normal amortisman (4 yıl), devamlı envanterde alış iskontosu, banka kredi belgeleri, statü yedekleri ve mali kâr konularını kapsar.",
                                           "points":  [
                                                          "Muhasebenin sadece bir grubun değil tüm ilgili tarafların çıkarlarını gözetmesi \u0027Sosyal sorumluluk\u0027 kavramıdır.",
@@ -5789,19 +5789,19 @@
                       "number":  15,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 7 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2022 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 7 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2021-2022 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2022 Güz Ara Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Yabancı para satış zararı, dönem sonu stok maliyeti, hesap türleri, yapılmakta olan yatırımlar, envanter çıkarma, bilanço eşitliği ve satış iadelerini kapsar.",
                                           "points":  [
                                                          "Kendi arsası üzerine bina yapan işletmenin yapım sürecindeki harcamaları 258 Yapılmakta Olan Yatırımlar hesabına borç kaydedilir.",
@@ -6291,19 +6291,19 @@
                       "number":  16,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 8 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 8 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2022-2023 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023 Güz Ara Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Sınıflama işlevi, hesap planı kodlaması, telif hakkı (260 Haklar), azalan bakiyelerde %50 üst sınırı, KDV tahakkuku ve çek cirosunu kapsar.",
                                           "points":  [
                                                          "Azalan bakiyeler yönteminde oran normal oranın 2 katıdır ancak VUK\u0027a göre %50\u0027yi geçemez (%30 x 2 = %60 yerine %50 uygulanır!).",
@@ -6788,19 +6788,19 @@
                       "number":  17,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 9 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023-2024 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 9 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2023-2024 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023-2024 Güz Ara Sınavı Özeti",
+                                          "title":  "2023-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Mal satışı karma tahsilat, verilen sipariş avansı, hisse senedi kısmi satışı, yenileme amaçlı zararla satış, vadesi gelen çek tahsili ve hesap kalanlarını kapsar.",
                                           "points":  [
                                                          "Maliyeti 40.000 TL, birikmiş amortismanı 8.000 TL (net 32.000 TL) olan demirbaş 30.000 TL\u0027ye satılırsa 2.000 TL ZARAR doğar; zarar olduğu için 549 Özel Fonlar hesabı KULLANILMAZ!",
@@ -7283,19 +7283,19 @@
                       "number":  18,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 10 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2024-2025 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 10 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2024-2025 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2024-2025 Güz Ara Sınavı Özeti",
+                                          "title":  "2024-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Yenileme amaçlı kârlı satış (549), dönem başı stok bulma, defter tutma işlevleri, alış iadesi ve Devreden KDV tahakkukunu kapsar.",
                                           "points":  [
                                                          "Yenileme amaçlı demirbaş satışında KDV satıştan doğduğu için 391 Hesaplanan KDV kullanılır (191 İndirilecek KDV kullanılmaz!).",
@@ -7782,19 +7782,19 @@
                       "number":  19,
                       "term":  1,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 11 (Vize Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2025-2026 Güz Ara Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 11 (Vize Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2025-2026 Güz Dönemi Ara Sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2025-2026 Güz Ara Sınavı Özeti",
+                                          "title":  "2025-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Özetleme işlevi (finansal tablolar), Fevkalade amortisman, kalıntı değer, satış iskontosu (%20 KDV), Hesaplanan KDV ve azalan bakiyeler (100.000 TL) konularını kapsar.",
                                           "points":  [
                                                          "Muhasebe özetleme işlevini \u0027Finansal tablolar\u0027 (bilanço, gelir tablosu) aracılığıyla yerine getirir.",
@@ -8280,19 +8280,19 @@
                       "number":  20,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 12 (Final Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2022 Güz Dönem Sonu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 12 (Final Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2021-2022 Güz Dönem Sonu (Final) sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2022 Güz Dönem Sonu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Hesap dönemi, nakit olmayan krediler, 501 Ödenmemiş Sermaye işleyişi, 7/A fonksiyon esası, kesin mizan ve kredi faizli ödeme kaydını kapsar.",
                                           "points":  [
                                                          "Alınan kredi vade sonunda faiziyle birlikte bankadan ödendiğinde: 780 Finansman Giderleri ve 300 Banka Kredileri BORÇLU, 102 Bankalar ALACAKLI kaydedilir.",
@@ -8793,19 +8793,19 @@
                       "number":  21,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 13 (Final Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023 Güz Dönem Sonu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 13 (Final Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2022-2023 Güz Dönem Sonu (Final) sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023 Güz Dönem Sonu Sınavı Özeti",
+                                          "title":  "Özgün Deneme Sınavı Özeti",
                                           "summary":  "Değerleme tanımı, mizan türleri eşleştirmesi, 261 Şerefiye, I. Tertip Yedek Akçe \u0026 I. Temettü hesaplaması ve 570/580 geçmiş yıl kâr-zarar mahsubunu kapsar.",
                                           "points":  [
                                                          "Net varlık değeri 200.000 TL olan işletme hazır müşteri kitlesi nedeniyle 250.000 TL\u0027ye alınırsa fazladan ödenen 50.000 TL \u0027261 Şerefiye\u0027 hesabına yazılır.",
@@ -9306,19 +9306,19 @@
                       "number":  22,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 14 (Final Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2023-2024 Güz Dönem Sonu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 14 (Final Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2023-2024 Güz Dönem Sonu (Final) sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2023-2024 Güz Dönem Sonu Sınavı Özeti",
+                                          "title":  "2023-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Pasifi düzenleyici hesaplar, muhasebe içi/dışı envanter farkı, mali kâr - KKEG ilişkisi, 371/193 geçici vergi aktarımı ve azalan bakiyeler son yıl amortismanını kapsar.",
                                           "points":  [
                                                          "Mali Kâr = Ticari Kâr + KKEG - Vergiden Muaf Gelirler. Buna göre 115.000 = 120.000 + KKEG - 20.000 =\u003e KKEG = 15.000 TL.",
@@ -9819,19 +9819,19 @@
                       "number":  23,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 15 (Final Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2024-2025 Güz Dönem Sonu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 15 (Final Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2024-2025 Güz Dönem Sonu (Final) sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2024-2025 Güz Dönem Sonu Sınavı Özeti",
+                                          "title":  "2024-Özgün Deneme Sınavı Özeti",
                                           "summary":  "Peşin ödenen vergilerin mahsubu (371), 180 Gelecek Aylara Ait Giderler, mali kâr hesabı, I. Tertip Yasal Yedek Akçe, kâr dağıtımı ve kesin mizan konularını kapsar.",
                                           "points":  [
                                                          "Mali Kâr = Ticari Kâr − Vergiden Muaf Gelirler + Kanunen Kabul Edilmeyen Giderler (KKEG).",
@@ -10353,19 +10353,19 @@
                       "number":  24,
                       "term":  2,
                       "type":  "past_exam",
-                      "exam":  "AÖF Çıkmış Sınav",
+                      "exam":  "Özgün Deneme Sınavı",
                       "name":  "Özgün Deneme Sınavı 16 (Final Kapsamı)",
                       "badge":  "Özgün Deneme Provası",
                       "color":  "emerald",
                       "icon":  "fa-file-signature",
                       "boss":  {
-                                   "name":  "2025-2026 Güz Dönem Sonu Sınavı (A Grubu)",
+                                   "name":  "Özgün Deneme Sınavı 16 (Final Kapsamı)",
                                    "avatar":  "📜",
                                    "introText":  "2025-2026 Güz Dönem Sonu (Final) sınavındaki 20 soruyu ayrıntılı çözümleriyle tamamla!"
                                },
                       "lessons":  [
                                       {
-                                          "title":  "2025-2026 Güz Dönem Sonu Sınavı Özeti",
+                                          "title":  "2025-Özgün Deneme Sınavı Özeti",
                                           "summary":  "STMM, bilanço denkliği, MDV satış kâr/zararı, 52 Sermaye Yedekleri, I. Tertip Yedek Akçe üst sınırı, 381 Gider Tahakkukları, 690 kapanış kayıtları ve VUK değerleme ölçülerini kapsar.",
                                           "points":  [
                                                          "I. Tertip Yasal Yedek Akçe üst sınırı = Ödenmiş Sermaye × %20. Önceki dönemlerde ayrılan tutar bu sınırdan düşülerek kalan eksik kısım kadar ayrılır.",
